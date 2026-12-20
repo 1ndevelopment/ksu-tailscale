@@ -163,4 +163,4 @@ ip link show tailscale0
 
 ## License
 
-MIT
+This repository itself is licensed under [`MITNC-1.0`](LICENSE).
